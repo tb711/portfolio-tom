@@ -7,10 +7,11 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header class="hero" id="top">
     <nav class="navbar">
       <ul class="nav-links">
@@ -26,47 +27,32 @@
       </ul>
     </nav>
 
-    <div class="hero-content">
+    <div class="hero-content" id="about">
       <div class="hero-text">
-        <!-- Remplace par ton nom et ton titre -->
         <h1><span>Tom Bonnardot</span></h1>
-        <h2>Étudiant en BTS SIO</h2>
       </div>
-
-    </div>
-  </header>
-
-  <main>
-    <!-- SECTION MON PROFIL -->
-    <section id="about" class="section">
-      <div class="section-title">
-        <h2>Profil – Tom Bonnardot</h2>
-      </div>
-      <div class="about-grid">
+      <div class="about-grid hero-about">
         <div>
-          <h3>Parcours</h3>
+          <h3>Mon profil</h3>
           <p>
-            Je m'appelle <strong>Tom Bonnardot</strong> et j'ai récemment obtenu mon
-            <strong>baccalauréat</strong> avec les spécialités <strong>Mathématiques</strong> et <strong>NSI</strong>. 
-            Je suis actuellement en alternance en entreprise, me formant aux métiers de l'informatique 
-            tout en développant des projets concrets et en autonomie, afin de construire une base solide 
-            en systèmes, réseaux et développement.
+            Je suis actuellement en alternance et je me forme aux métiers de l'informatique.
+            Je développe mes compétences en systèmes, réseaux et développement à travers des
+            projets concrets, avec l'objectif de devenir ingénieur informatique.
           </p>
-
         </div>
         <div class="about-details">
           <ul>
-            <li><strong>Nom :</strong> Bonnardot</li>
-            <li><strong>Prénom :</strong> Tom</li>
-
-            <li><strong>Formation :</strong> BTS SIO</li>
+            <li><strong>Formation :</strong> BTS SIO SISR</li>
             <li><strong>Statut :</strong> Alternant / Étudiant</li>
+            <li><strong>Spécialité :</strong> Systèmes et réseaux</li>
             <li><strong>Objectif :</strong> Devenir ingénieur informatique</li>
           </ul>
         </div>
       </div>
-    </section>
+    </div>
+  </header>
 
+  <main>
     <!-- SECTION COMPÉTENCES -->
     <section id="skills" class="section">
       <div class="section-title">
@@ -75,46 +61,56 @@
       </div>
 
       <div class="skills-grid">
-        <article class="skills-card">
-          <span class="skill-icon"><i class="fa-solid fa-chart-line"></i></span>
-          <h3>Supervision</h3>
-        </article>
-        <article class="skills-card">
-          <span class="skill-icon"><i class="fa-solid fa-ticket"></i></span>
-          <h3>Ticketing</h3>
-        </article>
-        <article class="skills-card">
-          <span class="skill-icon"><i class="fa-solid fa-cubes"></i></span>
-          <h3>Virtualisation</h3>
-        </article>
-        <article class="skills-card">
-          <span class="skill-icon"><i class="fa-solid fa-users-gear"></i></span>
-          <h3>Active Directory</h3>
-        </article>
-        <article class="skills-card">
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="TCP/IP & Réseaux" data-skill-description="Je connais les bases de l'adressage IP, des sous-réseaux, du routage et des principaux protocoles nécessaires au fonctionnement d'un réseau.">
           <span class="skill-icon"><i class="fa-solid fa-network-wired"></i></span>
           <h3>TCP/IP & Réseaux</h3>
         </article>
-        <article class="skills-card">
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Cisco Packet Tracer" data-skill-description="J'utilise Cisco Packet Tracer pour concevoir et tester des topologies réseau, configurer des équipements et vérifier la circulation des flux.">
           <span class="skill-icon"><i class="fa-solid fa-share-nodes"></i></span>
           <h3>Cisco Packet Tracer</h3>
         </article>
-        <article class="skills-card">
-          <span class="skill-icon"><i class="fa-solid fa-brain"></i></span>
-          <h3>IA</h3>
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Virtualisation" data-skill-description="Je comprends le fonctionnement des machines virtuelles et leur intérêt pour créer des environnements de test, isoler des services et optimiser les ressources d'un serveur.">
+          <span class="skill-icon"><i class="fa-solid fa-cubes"></i></span>
+          <h3>Virtualisation</h3>
         </article>
-        <article class="skills-card">
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Windows Server" data-skill-description="Je peux administrer les bases d'un environnement Windows Server : services réseau, comptes, partages, droits et intégration avec Active Directory.">
           <span class="skill-icon"><i class="fa-brands fa-windows"></i></span>
           <h3>Windows Server</h3>
         </article>
-        <article class="skills-card">
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Linux (Ubuntu / Debian)" data-skill-description="Je connais l'utilisation et l'administration de Linux sur Ubuntu et Debian : terminal, gestion des paquets, services, permissions et premiers réflexes de dépannage.">
           <span class="skill-icon"><i class="fa-brands fa-linux"></i></span>
           <h3>Linux<br>(Ubuntu/Debian)</h3>
         </article>
-        <article class="skills-card">
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Active Directory" data-skill-description="Je sais gérer des utilisateurs, des groupes et des droits dans un environnement Active Directory, notamment pour contrôler l'accès aux ressources d'une entreprise.">
+          <span class="skill-icon"><i class="fa-solid fa-users-gear"></i></span>
+          <h3>Active Directory</h3>
+        </article>
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Supervision" data-skill-description="J'ai acquis cette compétence en assurant la supervision de serveurs et d'équipements réseau. Je sais suivre leur état, repérer les alertes et réagir rapidement en cas d'anomalie.">
+          <span class="skill-icon"><i class="fa-solid fa-chart-line"></i></span>
+          <h3>Supervision</h3>
+        </article>
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Ticketing" data-skill-description="Je sais traiter un ticket de son ouverture à sa clôture : analyse de l'incident, priorisation, recherche de solution, compte rendu et suivi auprès de l'utilisateur.">
+          <span class="skill-icon"><i class="fa-solid fa-ticket"></i></span>
+          <h3>Ticketing</h3>
+        </article>
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Visual Studio Code" data-skill-description="J'utilise Visual Studio Code pour développer et organiser mes projets. Je connais notamment HTML, CSS, JavaScript, Python et les bases de SQL.">
           <span class="skill-icon"><i class="fa-solid fa-code"></i></span>
           <h3>VScode</h3>
         </article>
+        <article class="skills-card" tabindex="0" role="button" data-skill-title="Intelligence artificielle" data-skill-description="Je m'intéresse aux usages de l'intelligence artificielle en informatique et en cybersécurité, notamment pour l'analyse, l'automatisation et la détection de menaces.">
+          <span class="skill-icon"><i class="fa-solid fa-brain"></i></span>
+          <h3>IA</h3>
+        </article>
+      </div>
+
+      <div class="skill-modal" id="skill-modal" role="dialog" aria-modal="true" aria-labelledby="skill-modal-title" aria-describedby="skill-modal-description" hidden>
+        <div class="skill-modal-backdrop" data-close-skill-modal></div>
+        <div class="skill-modal-card">
+          <button class="skill-modal-close" type="button" aria-label="Fermer la fenêtre">&times;</button>
+          <span class="skill-modal-label">Compétence</span>
+          <h3 id="skill-modal-title"></h3>
+          <p id="skill-modal-description"></p>
+        </div>
       </div>
     </section>
 
@@ -193,9 +189,9 @@
         </div>
         <div class="projects-grid">
           <article class="project-card">
-            <h3>Réseau VLAN</h3>
-            <p>Mise en place d’un réseau simple comprenant un routeur, un switch, une machine cliente et un VLAN.</p>
-            <a href="fiche-reseau-vlan.pdf" class="btn secondary" target="_blank" rel="noreferrer">Voir plus</a>
+            <h3>Réseau physique avec VLAN et pfSense</h3>
+            <p>Mise en place d'un réseau physique avec un switch, une machine cliente, un VLAN dédié et un pare-feu pfSense pour segmenter et sécuriser les flux.</p>
+            <a href="e6-cybersecurite-supervision.html" class="btn secondary">Voir plus</a>
           </article>
         </div>
       </div>
@@ -223,8 +219,13 @@
 
       <div class="contact-content">
         <p>
-          Vous pouvez télécharger mon CV en cliquant ci-dessous.
+          Consultez mon CV directement ici ou téléchargez-le au format PDF.
         </p>
+        <div class="cv-preview" aria-label="Aperçu du CV">
+          <iframe src="cv-tom-bonnardot.pdf" title="Aperçu du CV de Tom Bonnardot">
+            <p>Votre navigateur ne peut pas afficher l'aperçu. <a href="cv-tom-bonnardot.pdf" target="_blank" rel="noreferrer">Ouvrir le CV</a></p>
+          </iframe>
+        </div>
         <div class="hero-actions">
           <a href="cv-tom-bonnardot.pdf" class="btn primary" download target="_blank" rel="noreferrer">
             Télécharger mon CV (PDF)
@@ -288,6 +289,46 @@
       });
     }
 
+    const skillCards = Array.from(document.querySelectorAll('.skills-card'));
+    const skillModal = document.getElementById('skill-modal');
+    const skillModalTitle = document.getElementById('skill-modal-title');
+    const skillModalDescription = document.getElementById('skill-modal-description');
+    const skillModalClose = skillModal ? skillModal.querySelector('.skill-modal-close') : null;
+    let lastSkillCard = null;
+
+    const closeSkillModal = () => {
+      if (!skillModal) return;
+      skillModal.hidden = true;
+      document.body.classList.remove('modal-open');
+      if (lastSkillCard) lastSkillCard.focus();
+    };
+
+    const openSkillModal = (card) => {
+      if (!skillModal || !skillModalTitle || !skillModalDescription) return;
+      lastSkillCard = card;
+      skillModalTitle.textContent = card.dataset.skillTitle || '';
+      skillModalDescription.textContent = card.dataset.skillDescription || '';
+      skillModal.hidden = false;
+      document.body.classList.add('modal-open');
+      skillModalClose?.focus();
+    };
+
+    skillCards.forEach((card) => {
+      card.addEventListener('click', () => openSkillModal(card));
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openSkillModal(card);
+        }
+      });
+    });
+
+    skillModalClose?.addEventListener('click', closeSkillModal);
+    skillModal?.querySelector('[data-close-skill-modal]')?.addEventListener('click', closeSkillModal);
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && skillModal && !skillModal.hidden) closeSkillModal();
+    });
+
     const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
     const scrollSpyRatio = 0.35;
 
@@ -306,12 +347,29 @@
       }
     };
 
+    const updateScrollProgress = () => {
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
+      document.documentElement.style.setProperty('--scroll-progress', `${progress}%`);
+    };
+
+    const updateNavbarSize = () => {
+      const navbar = document.querySelector('.navbar');
+      if (navbar) {
+        navbar.classList.toggle('scrolled', window.scrollY > 70);
+      }
+    };
+
+    const getPageTop = (element) => element.getBoundingClientRect().top + window.scrollY;
+
     const updateActiveOnScroll = () => {
-      const marker = window.scrollY + (window.innerHeight * scrollSpyRatio);
+      const navbar = document.querySelector('.navbar');
+      const navbarHeight = navbar ? navbar.getBoundingClientRect().height : 0;
+      const marker = window.scrollY + navbarHeight + (window.innerHeight * scrollSpyRatio);
       let current = navItems[0] || null;
 
       navItems.forEach((item) => {
-        if (item.target.offsetTop <= marker) {
+        if (getPageTop(item.target) <= marker) {
           current = item;
         }
       });
@@ -323,7 +381,7 @@
       link.addEventListener('click', (event) => {
         event.preventDefault();
 
-        const targetTop = target.getBoundingClientRect().top + window.scrollY;
+        const targetTop = getPageTop(target);
         const navbar = document.querySelector('.navbar');
         const navbarRect = navbar ? navbar.getBoundingClientRect() : null;
         const navbarOffset = navbarRect ? (navbarRect.height + navbarRect.top + 10) : 80;
@@ -339,8 +397,14 @@
     });
 
     window.addEventListener('scroll', updateActiveOnScroll, { passive: true });
+    window.addEventListener('scroll', updateNavbarSize, { passive: true });
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
     window.addEventListener('resize', updateActiveOnScroll);
+    window.addEventListener('resize', updateScrollProgress);
+    updateNavbarSize();
     updateActiveOnScroll();
+    updateScrollProgress();
+
   </script>
 </body>
 </html> 
